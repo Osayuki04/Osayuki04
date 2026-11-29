@@ -1,5 +1,5 @@
 <a href="https://osayukiobazee.com">
-  <img src="./assets/banner.svg" width="100%" alt="Osayuki Obazee, Software Engineer. I turn ideas into products. Full stack developer and founder of MEXO." />
+  <img src="./banner.svg" width="100%" alt="Osayuki Obazee, Software Engineer. I turn ideas into products. Full stack developer and founder of MEXO." />
 </a>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <img src="https://komarev.com/ghpvc/?username=Osayuki04&label=Profile%20views&color=3CCB7F&style=for-the-badge" alt="Profile views" />
 </p>
 
-<img src="./assets/h-about.svg" width="100%" alt="01 A bit about myself" />
+<img src="./h-about.svg" width="100%" alt="01 A bit about myself" />
 
 I'm a software engineer who builds **complete products**: frontend, backend, database and deploy. I turn ideas into reliable software that solves real problems, and I've shipped work across **football, healthcare, construction and automation**.
 
@@ -21,22 +21,22 @@ I'm a software engineer who builds **complete products**: frontend, backend, dat
 - 💬 Ask me about **React, Next.js, TypeScript, PHP, MongoDB, REST APIs and caching**
 - 🤝 Open to **full-time roles, collaborations**, and good conversations about products or football
 
-<img src="./assets/mexo-stats.svg" width="100%" alt="Currently building MEXO: 127k players, 51k transfers, 10.8k teams, 1.2k leagues, 171 countries, 115 API endpoints" />
+<img src="./mexo-stats.svg" width="100%" alt="Currently building MEXO: 127k players, 51k transfers, 10.8k teams, 1.2k leagues, 171 countries, 115 API endpoints" />
 
-<img src="./assets/h-work.svg" width="100%" alt="02 Products I shipped" />
+<img src="./h-work.svg" width="100%" alt="02 Products I shipped" />
 
 <p>
-  <a href="https://osayukiobazee.com/projects/mexo"><img src="./assets/card-mexo.svg" width="49%" alt="MEXO: football technology platform" /></a>
-  <a href="https://osayukiobazee.com/projects/jerkspots"><img src="./assets/card-jerkspots.svg" width="49%" alt="Jerkspots: QSR automation system" /></a>
+  <a href="https://osayukiobazee.com/projects/mexo"><img src="./card-mexo.svg" width="49%" alt="MEXO: football technology platform" /></a>
+  <a href="https://osayukiobazee.com/projects/jerkspots"><img src="./card-jerkspots.svg" width="49%" alt="Jerkspots: QSR automation system" /></a>
 </p>
 <p>
-  <a href="https://osayukiobazee.com/projects/yibera"><img src="./assets/card-yibera.svg" width="49%" alt="Yibera: hospital management system" /></a>
-  <a href="https://osayukiobazee.com/projects/ecocycle"><img src="./assets/card-ecocycle.svg" width="49%" alt="EcoCycle: Unity recycling education game" /></a>
+  <a href="https://osayukiobazee.com/projects/yibera"><img src="./card-yibera.svg" width="49%" alt="Yibera: hospital management system" /></a>
+  <a href="https://osayukiobazee.com/projects/ecocycle"><img src="./card-ecocycle.svg" width="49%" alt="EcoCycle: Unity recycling education game" /></a>
 </p>
 
 <p align="right"><a href="https://osayukiobazee.com/#projects"><b>See all the work →</b></a></p>
 
-<img src="./assets/h-experience.svg" width="100%" alt="03 Where I've worked" />
+<img src="./h-experience.svg" width="100%" alt="03 Where I've worked" />
 
 **Founder & Full-Stack Engineer · [MEXO](https://mexosports.com)** &nbsp;`May 2026 – Present`
 - Turned an ambiguous idea into a live football data platform used by **100+ registered users**
@@ -51,9 +51,9 @@ I'm a software engineer who builds **complete products**: frontend, backend, dat
 - Taught HTML, CSS, JavaScript, React, PHP and MySQL to **25+ students** over 20 weeks, resulting in **50+ deployed apps**
 - Ran **30+ code review and debugging workshops**, adapting explanations to different skill levels
 
-<img src="./assets/h-stack.svg" width="100%" alt="04 Tools I build with" />
+<img src="./h-stack.svg" width="100%" alt="04 Tools I build with" />
 
-<img src="./assets/marquee.svg" width="100%" alt="Next.js, React, TypeScript, PHP, MongoDB, PostgreSQL, REST APIs, data pipelines, caching, Docker, AI-assisted development" />
+<img src="./marquee.svg" width="100%" alt="Next.js, React, TypeScript, PHP, MongoDB, PostgreSQL, REST APIs, data pipelines, caching, Docker, AI-assisted development" />
 
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=ts,js,php,java,py,cs,html,css&theme=dark" alt="TypeScript, JavaScript, PHP, Java, Python, C#, HTML, CSS" />
@@ -73,7 +73,7 @@ I'm a software engineer who builds **complete products**: frontend, backend, dat
 <img src="https://img.shields.io/badge/GitHub_Copilot-070908?style=for-the-badge&logo=githubcopilot&logoColor=3CCB7F" alt="GitHub Copilot" />
 <img src="https://img.shields.io/badge/OpenAI_Codex-070908?style=for-the-badge&logo=openai&logoColor=3CCB7F" alt="OpenAI Codex" />
 
-<img src="./assets/h-stats.svg" width="100%" alt="05 On GitHub" />
+<img src="./h-stats.svg" width="100%" alt="05 On GitHub" />
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=Osayuki04&show_icons=true&hide_border=true&bg_color=070908&title_color=3CCB7F&text_color=EDF2EE&icon_color=3CCB7F&ring_color=3CCB7F" height="170" alt="GitHub stats" />
@@ -81,7 +81,7 @@ I'm a software engineer who builds **complete products**: frontend, backend, dat
 </p>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Osayuki04&hide_border=true&background=070908&ring=3CCB7F&fire=3CCB7F&currStreakNum=EDF2EE&sideNums=EDF2EE&currStreakLabel=3CCB7F&sideLabels=9BA59E&dates=9BA59E&stroke=1B211D" width="100%" alt="GitHub streak" />
 
-<img src="./assets/h-contact.svg" width="100%" alt="06 Get in touch today" />
+<img src="./h-contact.svg" width="100%" alt="06 Get in touch today" />
 
 ### Have a role in mind? Let's build it.
 
