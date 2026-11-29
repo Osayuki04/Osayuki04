@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="330" viewBox="0 0 580 330" role="img">
+<style></style>
+<rect width="580" height="330" fill="#111412"/>
+<rect width="580" height="4" fill="#3CCB7F"/>
+<text x="28" y="58" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#3CCB7F" >01</text>
+<text x="552" y="58" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#9BA59E" text-anchor="end">mexosports.com ↗</text>
+<text x="28" y="112" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#EDF2EE" >MEXO</text>
+<text x="28" y="140" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#3CCB7F" letter-spacing="1.8">FOOTBALL TECHNOLOGY PLATFORM</text>
+<text x="28" y="178" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA59E" >Live football data platform: 23-collection MongoDB schema,</text>
+<text x="28" y="200" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA59E" >115-endpoint PHP REST API and a React/Next.js frontend, plus a</text>
+<text x="28" y="222" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA59E" >pipeline ingesting 7.6k articles and 3.2k fixtures a week.</text>
+<rect x="28" y="254" width="284" height="26" fill="#3CCB7F"/>
+<text x="40" y="272" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#03140B" textLength="260" lengthAdjust="spacingAndGlyphs">-92% RESPONSE TIME  4.9S → 0.4S</text>
+<rect x="28" y="292" width="70" height="24" fill="none" stroke="#1b211d" stroke-width="1.5"/>
+<text x="37" y="309" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#EDF2EE" >Next.js</text>
+<rect x="106" y="292" width="55" height="24" fill="none" stroke="#1b211d" stroke-width="1.5"/>
+<text x="115" y="309" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#EDF2EE" >React</text>
+<rect x="169" y="292" width="40" height="24" fill="none" stroke="#1b211d" stroke-width="1.5"/>
+<text x="178" y="309" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#EDF2EE" >PHP</text>
+<rect x="217" y="292" width="70" height="24" fill="none" stroke="#1b211d" stroke-width="1.5"/>
+<text x="226" y="309" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#EDF2EE" >MongoDB</text>
+</svg>

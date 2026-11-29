@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img">
+<style>.tile{animation:fade .6s ease-out both}.pulse{animation:pulse 2.4s ease-in-out infinite}.rise{animation:rise .7s ease-out both}.bar{transform-origin:520px 0;animation:grow .8s .45s ease-out both}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
+<rect width="1200" height="470" fill="#070908"/>
+<rect class="tile" style="animation-delay:0.00s" x="170" y="40" width="130" height="64" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.08s" x="100" y="112" width="62" height="132" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.16s" x="100" y="252" width="62" height="62" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.24s" x="380" y="252" width="62" height="62" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.32s" x="40" y="322" width="130" height="108" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.40s" x="178" y="322" width="130" height="108" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.48s" x="316" y="322" width="56" height="108" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.56s" x="380" y="322" width="62" height="108" fill="#111412"/>
+<rect class="tile" style="animation-delay:0.64s" x="40" y="180" width="52" height="134" fill="#111412"/>
+<rect class="pulse" x="308" y="40" width="64" height="64" fill="#3CCB7F"/>
+<rect class="tile" x="170" y="112" width="202" height="202" fill="#0E2A1B"/>
+<text x="271" y="218" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="92" font-weight="800" fill="#3CCB7F" text-anchor="middle" textLength="150" lengthAdjust="spacingAndGlyphs">OO</text>
+<text x="271" y="262" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#EDF2EE" text-anchor="middle" letter-spacing="2">TECH CREATOR</text>
+<rect x="246" y="276" width="50" height="3" fill="#3CCB7F"/>
+<g class="rise">
+<text x="520" y="78" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#3CCB7F" >“</text>
+<text x="542" y="78" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="400" fill="#EDF2EE" >I turn ideas into</text>
+<text x="520" y="128" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" fill="#EDF2EE" textLength="250" lengthAdjust="spacingAndGlyphs">PRODUCTS</text>
+<text x="770" y="128" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" fill="#3CCB7F" >.</text>
+<text x="786" y="128" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" fill="#EDF2EE" >”</text>
+</g>
+<g class="rise" style="animation-delay:.15s">
+<text x="520" y="222" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="800" fill="#EDF2EE" textLength="300" lengthAdjust="spacingAndGlyphs">Osayuki</text>
+<text x="520" y="296" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="800" fill="#EDF2EE" textLength="280" lengthAdjust="spacingAndGlyphs">Obazee</text>
+</g>
+<rect class="bar" x="520" y="318" width="114" height="5" fill="#3CCB7F"/>
+<g class="rise" style="animation-delay:.3s">
+<rect x="520" y="344" width="300" height="44" fill="#3CCB7F"/>
+<text x="532" y="376" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#03140B" textLength="276" lengthAdjust="spacingAndGlyphs">SOFTWARE ENGINEER</text>
+<text x="520" y="422" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#9BA59E" >Full stack developer and founder of MEXO.</text>
+<text x="520" y="448" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#9BA59E" >I build whole products, front to back.</text>
+</g>
+<text x="1160" y="448" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#9BA59E" text-anchor="end" letter-spacing="1.5">WEST MIDLANDS, UK</text>
+<rect x="1100" y="40" width="60" height="4" fill="#3CCB7F"/>
+<text x="1160" y="70" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#EDF2EE" text-anchor="end">OSAYUKI</text>
+<text x="1160" y="88" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#EDF2EE" text-anchor="end">OBAZEE</text>
+</svg>

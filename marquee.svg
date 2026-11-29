@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img">
+<style>.m{animation:m 30s linear infinite}@keyframes m{to{transform:translateX(-1760px)}}</style>
+<rect width="1200" height="56" fill="#3CCB7F"/>
+<g class="m">
+<text x="0" y="37" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#03140B" textLength="1760" lengthAdjust="spacingAndGlyphs">NEXT.JS   •   REACT   •   TYPESCRIPT   •   PHP   •   MONGODB   •   POSTGRESQL   •   REST APIS   •   DATA PIPELINES   •   CACHING   •   DOCKER   •   AI-ASSISTED DEVELOPMENT   •   </text>
+<text x="1760" y="37" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#03140B" textLength="1760" lengthAdjust="spacingAndGlyphs">NEXT.JS   •   REACT   •   TYPESCRIPT   •   PHP   •   MONGODB   •   POSTGRESQL   •   REST APIS   •   DATA PIPELINES   •   CACHING   •   DOCKER   •   AI-ASSISTED DEVELOPMENT   •   </text>
+</g>
+</svg>

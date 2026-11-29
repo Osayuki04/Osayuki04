@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="330" viewBox="0 0 580 330" role="img">
+<style></style>
+<rect width="580" height="330" fill="#111412"/>
+<rect width="580" height="4" fill="#3CCB7F"/>
+<text x="28" y="58" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#3CCB7F" >04</text>
+<text x="552" y="58" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#9BA59E" text-anchor="end">case study ↗</text>
+<text x="28" y="112" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#EDF2EE" >ECOCYCLE</text>
+<text x="28" y="140" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#3CCB7F" letter-spacing="1.8">UNITY RECYCLING EDUCATION GAME</text>
+<text x="28" y="178" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA59E" >Educational Unity game teaching recycling through</text>
+<text x="28" y="200" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA59E" >waste-sorting mechanics, scoring and player feedback, built by</text>
+<text x="28" y="222" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA59E" >a small team working from tickets and code review.</text>
+<rect x="28" y="254" width="234" height="26" fill="#3CCB7F"/>
+<text x="40" y="272" font-family="Archivo, 'Archivo Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#03140B" textLength="210" lengthAdjust="spacingAndGlyphs">TEAM BUILD, TICKET-DRIVEN</text>
+<rect x="28" y="292" width="55" height="24" fill="none" stroke="#1b211d" stroke-width="1.5"/>
+<text x="37" y="309" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#EDF2EE" >Unity</text>
+<rect x="91" y="292" width="33" height="24" fill="none" stroke="#1b211d" stroke-width="1.5"/>
+<text x="100" y="309" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#EDF2EE" >C#</text>
+<rect x="132" y="292" width="40" height="24" fill="none" stroke="#1b211d" stroke-width="1.5"/>
+<text x="141" y="309" font-family="Archivo, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#EDF2EE" >OOP</text>
+</svg>
